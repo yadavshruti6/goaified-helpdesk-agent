@@ -1,5 +1,7 @@
 # HR/IT Helpdesk Agent — GoAified AI Agent Engineer Intern Take-Home
 
+## Demo video: [Watch the demo with voiceover](https://github.com/yadavshruti6/goaified-helpdesk-agent/blob/main/goaified-demo-final.mp4)
+
 **Author:** Shruti Yadav · B.Tech ECE, IIIT Kota (2027) ·
 [GitHub](https://github.com/yadavshruti6) ·
 [Portfolio](https://yadavshruti6.github.io/shruti-yadav-portfolio-site/)
